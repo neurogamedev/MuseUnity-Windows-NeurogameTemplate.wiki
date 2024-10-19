@@ -1,4 +1,4 @@
-# Welcome!
+# Neurogame Template Documentation [UNDER CONSTRUCTION]
 
 **V.1.0 (October 2024)**
 
