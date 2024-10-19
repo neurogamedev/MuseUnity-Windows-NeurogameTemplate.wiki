@@ -1,4 +1,4 @@
-# Neurogame Template Documentation [UNDER CONSTRUCTION]
+# Neurogame Template Documentation
 
 **V.1.0 (October 2024)**
 
