@@ -21,7 +21,7 @@ You should be nervous, but not because it’s hard or complicated, I have taken 
 
 Oh, also, I’d like to introduce the concept of neurorights for the neurogaming market. This may sound a bit dry and lofty but still, I implore you to **proactively protect neurogamers’ privacy**. Don’t be evil, please.
 
-Having said that, if you have no idea how the brain works, I recommend you **check the chapter on Neurology for Beginners**. It’s going to make your neurogaming career much easier. No, we can’t read minds yet… at least, not with the Muse 2.
+Having said that, if you have no idea how the brain works, I recommend you check the chapter on [Neuroscience for Beginners](https://github.com/neurogamedev/MuseUnity-Windows-NeurogameTemplate/wiki/3.-Neuroscience-for-Beginners). It’s going to make your neurogaming career much easier. No, we can’t read minds yet… at least, not with the Muse 2.
 
 Thanks for reading this foreword. I am aware it’s the least exciting part of the documentation…
 
