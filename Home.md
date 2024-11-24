@@ -1,3 +1,4 @@
+
 # Neurogame Template Documentation
 
 **V.1.1 (November 2024)**
@@ -14,9 +15,9 @@ Basically, do as you please but do not sell copies of the content herein present
 
 # About this Documentation
 
-This document serves as a reference not only for the Neurogame Template, but also as a crash course for any game developer who would like to try their hand at neurogames but is nervous about the neurology part of it.
+This Wiki serves as a reference not only for the Neurogame Template, but also as a crash course for any game developer who would like to try their hand at neurogames but is nervous about the neurology part of it.
 
-You should be nervous, but not because it’s hard or complicated, I have taken care of that part. With great power comes great responsibility, you see. If you check the Index on the previous page, you’ll find that half of this documentation deals with laws and science. The other half is the documentation on the template. I am a bit of a lawful-good kind of person. Which is why the first chapter is about the legal framework of this template. You may not need to care about it when you first open the project but, do remember to check again if you plan to make money out of your work. **You must pay a commercial license to Interaxon if you plan to sell a neurogame that uses this template**.
+You should be nervous, but not because it’s hard or complicated, I have taken care of that part. With great power comes great responsibility, you see. If you check the Index on the sidebar, you’ll find that half of this documentation deals with laws and science. The other half is the documentation on the template. I am a bit of a lawful-good kind of person. Which is why the first chapter is about the legal framework of this template. You may not need to care about it when you first open the project but, do remember to check again if you plan to make money out of your work. **You must pay a commercial license to Interaxon if you plan to sell a neurogame that uses this template**.
 
 Oh, also, I’d like to introduce the concept of neurorights for the neurogaming market. This may sound a bit dry and lofty but still, I implore you to **proactively protect neurogamers’ privacy**. Don’t be evil, please.
 
