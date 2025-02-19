@@ -1,7 +1,7 @@
 
 # Neurogame Template Documentation
 
-**V.1.1 (November 2024)**
+**V.1.2 (February 2025)**
 
 Hello! If you are reading these lines, you have arrived to the documentation written by Diego Saldívar for the publicly available Neurogame Template. This template was designed to easily make neurogames in Unity using a Muse 2 headset used on a Windows PC.
 
